@@ -2,7 +2,7 @@
 
 Đồ án Lập trình hướng đối tượng (Java Swing) – Nhóm N24DCCN064
 
-Báo cáo: [`docs/bao_cao/N24DCCN064_Bao_Cao_Do_An_OOP.pdf`](docs/bao_cao/N24DCCN064_Bao_Cao_Do_An_OOP.pdf) (bản Word: [`.docx`](docs/bao_cao/N24DCCN064_Bao_Cao_Do_An_OOP.docx)).
+Báo cáo: [`docs/bao_cao/N24DCCN064.pdf`](docs/bao_cao/N24DCCN064.pdf) (bản Word: [`.docx`](docs/bao_cao/N24DCCN064.docx)).
 
 ## Yêu cầu
 - JDK 17 trở lên
